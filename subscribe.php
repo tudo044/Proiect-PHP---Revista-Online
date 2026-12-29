@@ -40,8 +40,9 @@ if (isset($_POST['submit_newsletter']) && isset($_POST['email_newsletter'])) {
       
         
       
-        $email_tau = "andreitudorache68@gmail.com"; 
-        $parola_aplicatie = "REMOVED"; 
+        $config = require __DIR__ . '/config.php';
+        $email_tau = $config['email'];
+        $parola_aplicatie = $config['email_password'];
        
         
         $mail = new PHPMailer(true);

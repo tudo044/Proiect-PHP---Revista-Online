@@ -23,11 +23,11 @@ class Database {
             $this->dbName = "revista_online_db"; // Numele bazei tale locale
         } else {
             // ---> AICI SUNT SETARILE PENTRU INFINITYFREE (LIVE)
-            // Am pus datele tale exacte aici:
-            $this->host = "sql100.infinityfree.com";
-            $this->username = "if0_40383803";
-            $this->password = "REMOVED"; // Parola ta este pusa aici
-            $this->dbName = "if0_40383803_revista_online_db";
+            $config = require __DIR__ . '/../config.php';
+            $this->host = $config['db_host'];
+            $this->username = $config['db_username'];
+            $this->password = $config['db_password'];
+            $this->dbName = $config['db_name'];
         }
 
         // Conectarea efectiva la baza de date

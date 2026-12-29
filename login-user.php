@@ -11,7 +11,8 @@ $mesaj_eroare = '';
 
 
 $recaptcha_site_key = '6LdEtTEsAAAAAHqMWZAGJYB-1pKz1uQYOBX0jG5O'; 
-$recaptcha_secret_key = 'REMOVED';
+$config = require __DIR__ . '/config.php';
+$recaptcha_secret_key = $config['recaptcha_secret_key'];
 
 if (isset($_POST['submit'])) {
     

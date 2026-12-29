@@ -17,7 +17,8 @@ $mesaj_trimis = '';
 
 
 $recaptcha_site_key = '6LdEtTEsAAAAAHqMWZAGJYB-1pKz1uQYOBX0jG5O'; 
-$recaptcha_secret_key = 'REMOVED';
+$config = require __DIR__ . '/config.php';
+$recaptcha_secret_key = $config['recaptcha_secret_key'];
 
 if (isset($_POST['submit'])) {
 
@@ -42,8 +43,8 @@ if (isset($_POST['submit'])) {
         else {
            
             
-            $email_tau = "andreitudorache68@gmail.com"; 
-            $parola_aplicatie = "REMOVED"; 
+            $email_tau = $config['email'];
+            $parola_aplicatie = $config['email_password'];
 
             $nume_expeditor = $_POST['nume'];
             $email_expeditor = $_POST['email'];
